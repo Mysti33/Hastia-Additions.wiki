@@ -11,7 +11,11 @@
 ## Wiki Pages
 
 [Totems](https://github.com/Mysti33/Hastia-Additions/wiki/Totems)
+
 [Spells](https://github.com/Mysti33/Hastia-Additions/wiki/Spells)
+
 [Special Effects](https://github.com/Mysti33/Hastia-Additions/wiki/Special-Effects)
+
 [Tools](https://github.com/Mysti33/Hastia-Additions/wiki/Tools)
+
 [Custom Crafts](https://github.com/Mysti33/Hastia-Additions/wiki/Custom-Crafts)
