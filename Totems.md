@@ -9,6 +9,7 @@ The Fire Totem allows you to launch fireballs, gain fire immunity, and increases
 
 ## Usage:
 Activate to cast fireballs
+
 Grants temporary fire resistance
 
 ## Tips:
@@ -26,6 +27,7 @@ The Earth Totem can trigger explosions and may give an upgraded Totem of Undying
 
 ## Usage:
 Use for area damage in combat
+
 Provides defensive buffs
 
 
@@ -40,4 +42,5 @@ The Air Totem gives Feather Falling effects and allows large jumps or quick esca
 
 ## Usage:
 Great for avoiding fall damage
+
 Use for quick exploration
